@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these replication materials, please cite this release."
+title: "Replication materials for Mapping Heat-Adaptation Priority Transitions for Older Adults in Central Nanjing: The Role of Candidate-Resource Proximity"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Fang
+    given-names: Yao
+    affiliation: "College of Art & Design, Nanjing Tech University"
+  - family-names: Wang
+    given-names: Xiaokui
+    affiliation: "College of Architecture, Nanjing Tech University"
+  - family-names: Xiao
+    given-names: Yao
+    affiliation: "College of Architecture, Nanjing Tech University"
+repository-code: "https://github.com/w949806553-droid/Nanjing-Heat-Adaptation-Replication"
+keywords:
+  - urban heat adaptation
+  - older adults
+  - Nanjing
+  - spatial prioritisation
+  - reproducibility
+  - candidate-resource proximity

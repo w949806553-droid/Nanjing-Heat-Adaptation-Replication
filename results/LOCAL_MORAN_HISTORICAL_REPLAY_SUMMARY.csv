@@ -1,0 +1,3 @@
+variable,global_I,global_p,HH_cells,historical_replay_p_max_abs_diff,historical_replay_class_mismatches,support
+B,0.8089821201461097,0.001,2300,0.0,0,15095
+R_corrected,0.7476680551309172,0.001,1774,0.0,0,15095

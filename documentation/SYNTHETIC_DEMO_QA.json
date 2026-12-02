@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "scope": "synthetic demo rerun in v2.1; 144 cells, 143 valid, 142 common",
+  "private_regression_separate": true
+}

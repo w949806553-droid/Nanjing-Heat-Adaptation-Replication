@@ -1,0 +1,7 @@
+# Independent prepared-input replay (30 November 2026)
+
+A clean macOS arm64 CPython 3.13.5 environment installed the pinned core dependencies without changes. The synthetic example passed. With separately prepared, version-matched real inputs, the model reproduced 15,101 valid cells, 15,094 ensemble-support cells, 2,473 HAAU cells and 78 components. All 226,410 scenario selection flags, all 2,106 provisional classifications and all 78 final profiles matched the archived authority after consistent label mapping. The independently prepared demand-side table reproduced H/E/V/B within 1e-12 and all Baseline upper-set selections matched.
+
+A separate CPython 3.13.9 environment reproduced Local Moran B and corrected R on 15,095 non-island cells, using Queen weights, row standardisation, 999 conditional permutations, seed 20260720, two-sided pseudo-p values and variable-wise BH adjustment. All 30,190 p values and independently computed BH q values matched exactly; all LISA classes matched. The HH transitions were 1,361 retained, 939 lost and 413 gained. The original corrected-run script and runtime log were not recovered.
+
+These are independent prepared-input replay results, not full raw-data end-to-end reconstruction. Five further extended scripts were compile-checked privately, not executed. The reconstructed GEE code was not run in this audit. No real input tables or cell-level outputs are distributed in this candidate.

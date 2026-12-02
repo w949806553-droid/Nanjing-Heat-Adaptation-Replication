@@ -1,0 +1,4 @@
+group,scenario_ids,n_alternatives,all_selected,mean_frequency_main_HAAU_cells
+data_construct,S01;S02;S03;S04,4,1574,0.868
+parameter,S05;S06;S07;S08,4,1651,0.861
+rule,S09;S10;S11;S12;S13;S14,6,1667,0.934

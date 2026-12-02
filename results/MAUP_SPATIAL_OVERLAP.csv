@@ -1,0 +1,17 @@
+scenario,domain,area_km2,HAAU_jaccard,R_spearman_area
+X0_Y0,full_fixed_footprint,610.92,1.0,1.0
+X0_Y0,pairwise_valid,604.04,1.0,1.0
+X0_Y0,all_four_valid,543.52,1.0,1.0
+X0_Y0,all_four_valid_full_tiles,483.22,1.0,1.0
+X100_Y0,full_fixed_footprint,610.92,0.636,0.904
+X100_Y0,pairwise_valid,576.64,0.653,0.904
+X100_Y0,all_four_valid,543.52,0.655,0.903
+X100_Y0,all_four_valid_full_tiles,483.22,0.659,0.902
+X0_Y100,full_fixed_footprint,610.92,0.643,0.903
+X0_Y100,pairwise_valid,573.64,0.657,0.903
+X0_Y100,all_four_valid,543.52,0.659,0.901
+X0_Y100,all_four_valid_full_tiles,483.22,0.664,0.901
+X100_Y100,full_fixed_footprint,610.92,0.566,0.84
+X100_Y100,pairwise_valid,561.72,0.586,0.84
+X100_Y100,all_four_valid,543.52,0.587,0.838
+X100_Y100,all_four_valid_full_tiles,483.22,0.593,0.838

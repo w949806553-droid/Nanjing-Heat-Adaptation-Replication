@@ -1,0 +1,8 @@
+metric,value
+primary_resources,1133.0
+one_anchor_resources,1085.0
+anchor_HAAU_cells,2577.0
+anchor_HAAU_components,66.0
+primary_vs_anchor_R_spearman,0.99994
+primary_vs_anchor_Top20_Jaccard,0.998
+primary_vs_anchor_HAAU_Jaccard,0.994

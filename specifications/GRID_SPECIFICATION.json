@@ -1,0 +1,40 @@
+{
+  "crs": "EPSG:32650",
+  "origin_easting_m": 650200,
+  "origin_northing_m": 3527000,
+  "cell_size_m": 200,
+  "grid_id": "200m_{row:04d}_{col:04d}",
+  "row_direction": "north",
+  "column_direction": "east",
+  "center_offset_m": [
+    100,
+    100
+  ],
+  "historical_retained_grid_cells": 15273,
+  "valid_main_cells": 15101,
+  "common_support_cells": 15094,
+  "domain_rule": "Historical candidate lattice retained when historical LST was finite and total population positive; not every full cell of the six districts",
+  "MAUP_offsets_m": [
+    [
+      0,
+      0
+    ],
+    [
+      100,
+      0
+    ],
+    [
+      0,
+      100
+    ],
+    [
+      100,
+      100
+    ]
+  ],
+  "initial_lattice_cells": 20189,
+  "positive_population_cells": 16371,
+  "excluded_nonpositive_population_cells": 3818,
+  "excluded_initial_LST_missing_among_positive_population": 1098,
+  "local_moran_nonisland_cells": 15095
+}

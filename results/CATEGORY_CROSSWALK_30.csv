@@ -1,0 +1,31 @@
+Source major label (CN),Source category label (CN),Source major label (EN),Source category label (EN),AMap reference code(s),Code resolution,Reference category scope,First scenario,S1 records,S2 added records,S2 cumulative records
+休闲娱乐,KTV,Leisure and entertainment,Karaoke venues,080302,LABEL_MATCH,Karaoke venue,S1,3,0,3
+休闲娱乐,其他,Leisure and entertainment,Other leisure and entertainment,080000,PARENT_ONLY,Broad class; specific category not recoverable,S1,12,0,12
+休闲娱乐,农家乐,Leisure and entertainment,Rural leisure / farm stays,080000,PARENT_ONLY,No unique category match; parent reference only,S1,4,0,4
+休闲娱乐,剧场,Leisure and entertainment,Theatres,080603,LABEL_MATCH,Theatre,S1,7,0,7
+休闲娱乐,度假养老,Leisure and entertainment,Holiday and elder-care venues,080400,GROUP_MATCH,Holiday and nursing resort group; detailed type unresolved,S1,3,0,3
+休闲娱乐,棋牌室,Leisure and entertainment,Card and chess rooms,080306,LABEL_MATCH,Card and chess room,S1,1,0,1
+休闲娱乐,游乐场,Leisure and entertainment,Amusement parks,080501,LABEL_MATCH,Amusement park,S1,19,0,19
+休闲娱乐,电影院,Leisure and entertainment,Cinemas,080601,LABEL_MATCH,Cinema,S1,9,0,9
+休闲娱乐,网吧,Leisure and entertainment,Internet cafés,080308,LABEL_MATCH,Internet bar,S1,2,0,2
+休闲娱乐,酒吧,Leisure and entertainment,Bars,080304,LABEL_MATCH,Bar,S1,5,0,5
+旅游景点,世界遗产,Tourist attractions,World heritage sites,110201,LABEL_MATCH,World heritage site,S1,1,0,1
+旅游景点,公园,Tourist attractions,Parks,110101,LABEL_MATCH,Park,S1,149,0,149
+旅游景点,其他,Tourist attractions,Other tourist attractions,110000,PARENT_ONLY,Broad class; specific category not recoverable,S1,496,0,496
+旅游景点,动物园,Tourist attractions,Zoos,110102,LABEL_MATCH,Zoo,S1,14,0,14
+旅游景点,宗教,Tourist attractions,Religious sites,110205; 110206; 110207,GROUP_MATCH,"Examples of religious-site codes (temples, churches, mosques); no separate counts or exhaustive code assignment",S1,16,0,16
+旅游景点,广场,Tourist attractions,Squares,110105,LABEL_MATCH,City plaza reference,S1,174,0,174
+旅游景点,景点,Tourist attractions,Scenic attractions,110200,GROUP_MATCH,Scenic attraction group; detailed type unresolved,S1,60,0,60
+旅游景点,植物园,Tourist attractions,Botanical gardens,110103,LABEL_MATCH,Botanical garden,S1,19,0,19
+旅游景点,水族馆,Tourist attractions,Aquariums,110104,LABEL_MATCH,Aquarium,S1,6,0,6
+旅游景点,纪念馆,Tourist attractions,Memorial halls,110204,LABEL_MATCH,Memorial hall,S1,7,0,7
+科教文化,会展展览,"Science, education and culture",Convention and exhibition venues,140200; 140300,GROUP_MATCH,Exhibition halls and convention centres; no per-code counts available,S2,0,281,281
+科教文化,其他,"Science, education and culture","Other science, education and culture venues",140000,PARENT_ONLY,Broad class; specific category not recoverable,S2,0,74,74
+科教文化,博物馆,"Science, education and culture",Museums,140100,LABEL_MATCH,Museum group,S2,0,88,88
+科教文化,图书馆,"Science, education and culture",Libraries,140500,LABEL_MATCH,Library,S2,0,258,258
+科教文化,培训单位,"Science, education and culture",Training institutions,141400,LABEL_MATCH,Training institution reference,S2,0,2,2
+科教文化,文化宫,"Science, education and culture",Cultural centres / palaces,140800,LABEL_MATCH,Cultural palace,S2,0,48,48
+科教文化,科技馆,"Science, education and culture",Science and technology museums,140600,LABEL_MATCH,Science and technology museum,S2,0,11,11
+科教文化,科研单位,"Science, education and culture",Research institutions,141300,LABEL_MATCH,Research institution reference,S2,0,1,1
+科教文化,美术展览,"Science, education and culture",Art exhibition venues,140400,GROUP_MATCH,Art gallery reference; broader exhibition label does not prove unique code,S2,0,58,58
+科教文化,高等教育,"Science, education and culture",Higher education institutions,141201,LABEL_MATCH,University and college reference,S2,0,2,2

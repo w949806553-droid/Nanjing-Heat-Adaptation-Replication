@@ -1,0 +1,8 @@
+estimator,n,positive,nonpositive,median,q25,q75,bootstrap_p025,bootstrap_p975
+old_contrast,31,23,8,1.98,-0.32,3.45,0.77,2.86
+equal_ring_contrast,31,22,9,1.91,-0.54,3.43,0.77,2.86
+pooled_pixel_contrast,31,22,9,1.72,-0.4,3.38,0.79,2.83
+other_park_equal_ring_contrast,31,22,9,1.91,-0.54,3.6,0.62,2.86
+other_park_pooled_contrast,31,22,9,1.89,-0.4,3.52,0.68,2.83
+broad_equal_ring_contrast,31,26,5,3.4,1.69,4.21,1.91,3.75
+broad_pooled_contrast,31,26,5,3.19,1.69,4.13,1.88,3.87

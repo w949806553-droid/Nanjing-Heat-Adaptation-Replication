@@ -1,0 +1,2 @@
+# Additional packages for upstream excerpts; not independently installed in v2.1.
+rasterio==1.5.0

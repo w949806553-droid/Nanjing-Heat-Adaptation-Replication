@@ -1,0 +1,8 @@
+# Separate historical replay environment (Python 3.13.9), not a tested v2.1 install.
+# numba was absent. Do not combine with core lock.
+esda==2.10.0
+libpysal==4.15.0
+statsmodels==0.14.6
+numpy==2.4.3
+pandas==3.0.1
+geopandas==1.1.3

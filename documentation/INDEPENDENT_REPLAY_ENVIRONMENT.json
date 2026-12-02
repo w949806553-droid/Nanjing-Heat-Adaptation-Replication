@@ -1,0 +1,45 @@
+{
+  "audit_date": "2026-11-30",
+  "host": {
+    "os": "macOS 27.2.1",
+    "kernel": "Darwin 27.2.0",
+    "architecture": "arm64",
+    "system_python": "3.9.6",
+    "uv": "0.13.6"
+  },
+  "core_environment": {
+    "interpreter": "CPython 3.13.5",
+    "install_method": "uv; exact public requirements.txt; unchanged",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "geopandas": "1.1.2",
+      "scipy": "1.17.0",
+      "shapely": "2.1.2",
+      "pyproj": "3.7.2",
+      "pyogrio": "0.12.1",
+      "packaging": "26.4",
+      "certifi": "2026.11.20",
+      "tzdata": "2026.6",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6"
+    },
+    "scope": "synthetic, baseline, prepared-input core and classifier."
+  },
+  "local_moran_environment": {
+    "interpreter": "CPython 3.13.9",
+    "install_method": "uv; requirements_local_moran_historical.txt unchanged",
+    "packages": {
+      "esda": "2.10.0",
+      "libpysal": "4.15.0",
+      "statsmodels": "0.14.6",
+      "numpy": "2.4.3",
+      "pandas": "3.0.1",
+      "geopandas": "1.1.3",
+      "shapely": "2.2.0",
+      "pyogrio": "0.13.0",
+      "numba": "NOT_INSTALLED"
+    },
+    "scope": "B/R Local Moran module only; unpinned spatial I/O dependencies recorded above."
+  }
+}

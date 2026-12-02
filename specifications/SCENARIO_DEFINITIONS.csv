@@ -1,0 +1,16 @@
+scenario,factor,definition,candidate_group,common_support,other_factors,status
+S00,Reference,2025 H1 / V1 / S2 / 450 m / Cmax / lambda=1 / top20% / C<0.5 / Queen / min5,Reference,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S01,Thermal year,2022 LST,Data/construct,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S02,Heat-environment construct,H2 = 0.6 H1 + 0.2 normalized NDBI + 0.2 (1 - normalized NDVI); recomputed 2025 optical inputs; no second normalization,Data/construct,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S03,Demographic construct,V2 = normalized (0.45 V1 + 0.55 normalized log1p(age65plus/4 ha)),Data/construct,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S04,Proximity operator,Category-level Cunion = 1-(1-C_out)(1-C_in); do not use pointwise union field,Data/construct,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S05,Screening distance,300 m,Parameter,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S06,Screening distance,600 m,Parameter,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S07,Conditioning strength,lambda=0.5,Parameter,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S08,Conditioning strength,lambda=2,Parameter,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S09,Priority share,15%,Rule,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S10,Priority share,25%,Rule,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S11,Proximity gate,C<0.4,Rule,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S12,Proximity gate,C<0.6,Rule,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S13,Minimum component,3 cells,Rule,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT
+S14,Minimum component,8 cells,Rule,15094,S00,C17A_APPROVED_FIXED_S2_COMMON_SUPPORT

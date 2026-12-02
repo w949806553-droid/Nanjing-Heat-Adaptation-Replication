@@ -1,0 +1,21 @@
+file,field,meaning
+grid.gpkg,grid_id,unique identifier
+grid.gpkg,row,northward integer lattice index
+grid.gpkg,col,eastward integer lattice index
+grid.gpkg,geometry,200 m cell polygon EPSG:32650
+grid.gpkg,thermal_district,optional district label; not used in score
+grid.gpkg,total_pop,calibrated total population
+grid.gpkg,age0_14,calibrated age count
+grid.gpkg,age15_59,calibrated age count
+grid.gpkg,age60_64,calibrated age count
+grid.gpkg,age65plus,calibrated age count
+grid.gpkg,lst_med_25_q1,2025 QA1 seasonal median LST cell mean Celsius
+grid.gpkg,lst_med_22_q1,2022 QA1 seasonal median LST cell mean Celsius
+grid.gpkg,ndvi_2025,recomputed 2025 optical NDVI; legacy fields rejected
+grid.gpkg,ndbi_2025,recomputed 2025 optical NDBI; legacy fields rejected
+points.gpkg,first_scenario,S1 outdoor or S2 added indoor
+points.gpkg,geometry,corrected point EPSG:32650
+components.csv,HAAU_ID,component identifier
+components.csv,D1,mean B
+components.csv,D2,zero C share
+components.csv,D4,evidence sensitivity delta C

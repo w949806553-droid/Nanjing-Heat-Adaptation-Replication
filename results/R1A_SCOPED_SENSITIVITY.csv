@@ -1,0 +1,4 @@
+scenario,HAAU_cells,components,HAAU_J_ref_full,HAAU_new_cells,HAAU_lost_cells
+reference,2473,78,1.0,0,0
+A_literal,2477,78,0.934,87,83
+A_hold_uncertain,2476,78,0.934,86,83
